@@ -2,7 +2,180 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Євчинець Андрій — графічний дизайнер</title>
+<meta name="claude:search" content="Мінімалістичне двомовне (українська та англійська) портфоліо графічного дизайнера у стилі сучасних креативних студій на кшталт Koto. Великі заголовки, сітка проєктів, сторінка кожної роботи, про мене, навички та контакти. Адаптовано під телефони, є світла й темна теми.">
+<style>
+:root{--bg:#f5f5f3;--fg:#0b0b0b;--mut:#76766f;--line:#dcdcd7;--card:#e9e9e5;--acc:#e2431f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c0c0b;--fg:#f4f4f0;--mut:#8c8c85;--line:#262624;--card:#1a1a18;--acc:#ff6a43;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c0c0b;--fg:#f4f4f0;--mut:#8c8c85;--line:#262624;--card:#1a1a18;--acc:#ff6a43;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+.wrap{padding:0 clamp(16px,3vw,40px);max-width:1680px;margin:0 auto}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:700;font-size:18px;letter-spacing:-.03em}
+.r{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
+.dn{display:flex;gap:28px}.dn a:hover,.lg button.on{color:var(--fg)}.dn a{color:var(--mut)}.dn a:hover{color:var(--fg)}
+.lg{display:flex;gap:2px;font-size:14px}.lg button{background:none;border:0;padding:6px 8px;cursor:pointer;color:var(--mut);font-weight:500}.lg button.on{color:var(--fg);font-weight:700}
+#th{background:none;border:1.5px solid var(--fg);border-radius:99px;width:32px;height:32px;cursor:pointer;font-size:14px;line-height:1;padding:0}#mb{display:none;background:none;border:0;padding:8px 0;font-weight:600;cursor:pointer}
+#ov{display:none;position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 56px);height:33vh;z-index:15;background:var(--bg);padding:16px 16px 14px;flex-direction:column;justify-content:space-between;border-bottom:1.5px solid var(--fg)}
+#ov a{font-size:clamp(24px,7.5vw,34px);font-weight:600;letter-spacing:-.04em;line-height:1.1;padding:2px 0}#bd{display:none;position:fixed;inset:0;z-index:14;background:rgba(0,0,0,.45)}
+body.m #ov{display:flex}body.m #bd{display:block}body.m{overflow:hidden}
+.hero{padding:clamp(60px,14vh,160px) 0 clamp(50px,9vh,100px)}
+.hero small{display:block;font-size:15px;font-weight:600;color:var(--mut);margin-bottom:24px}
+.hero h1{font-size:clamp(46px,11.5vw,190px);line-height:.93;letter-spacing:-.055em;font-weight:700;margin:0;max-width:11ch}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:clamp(32px,6vw,80px);flex-wrap:wrap}
+.hero p{max-width:34ch;margin:0;font-size:clamp(18px,2vw,24px);line-height:1.3;letter-spacing:-.02em}
+.cta{border:1.5px solid var(--fg);border-radius:99px;padding:12px 26px;font-weight:600;font-size:15px;transition:.2s}.cta:hover{background:var(--fg);color:var(--bg)}
+.sh{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0;border-top:1.5px solid var(--fg);font-weight:600;font-size:15px}
+.sh span{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(28px,4vw,56px) clamp(12px,1.5vw,20px);padding-bottom:clamp(60px,10vw,140px)}
+.thumb{aspect-ratio:1;border-radius:4px;overflow:hidden;background:var(--card)}
+.thumb svg{width:100%;height:100%;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .thumb svg{transform:scale(1.05)}
+.cap{display:flex;justify-content:space-between;gap:16px;padding-top:14px;font-size:15px}
+.cap b{font-size:clamp(20px,2vw,28px);letter-spacing:-.03em;font-weight:600;display:block;line-height:1.15}
+.cap span{color:var(--mut)}.cap .y{white-space:nowrap;text-align:right}
+section.a{padding-bottom:clamp(60px,10vw,140px)}
+.st{font-size:clamp(28px,5.2vw,76px);line-height:1.03;letter-spacing:-.045em;font-weight:600;margin:0 0 32px;max-width:22ch}
+.st em{font-style:normal;color:var(--mut)}
+.sk{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 20px;margin-top:clamp(40px,6vw,90px)}
+.sk h3{margin:0 0 14px;font-size:15px;color:var(--mut);font-weight:600}
+.sk ul{list-style:none;margin:0;padding:0}.sk li{padding:8px 0;border-top:1px solid var(--line);font-size:19px;font-weight:500;letter-spacing:-.02em}
+footer{background:var(--fg);color:var(--bg);padding:clamp(50px,8vw,110px) 0 36px}
+footer .hi{font-size:clamp(46px,12vw,200px);font-weight:700;letter-spacing:-.06em;line-height:.9;margin:0 0 20px}
+footer .em{font-size:clamp(20px,3.4vw,44px);letter-spacing:-.035em;font-weight:600;word-break:break-all}
+footer .em:hover{color:var(--acc)}
+.fr{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:32px;font-size:15px;font-weight:500}
+.cp{border:1.5px solid currentColor;background:none;border-radius:99px;padding:8px 18px;cursor:pointer;font-weight:600}
+.cp:hover{background:var(--bg);color:var(--fg)}
+.cr{margin-top:clamp(40px,7vw,100px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px;opacity:.6}
+#detail{display:none;padding-bottom:clamp(50px,8vw,100px)}
+body.d #home{display:none}body.d #detail{display:block}
+.bk{display:inline-block;margin:24px 0 clamp(24px,4vw,56px);font-weight:600;font-size:15px;color:var(--mut)}.bk:hover{color:var(--fg)}
+#detail h1{font-size:clamp(42px,9vw,150px);line-height:.95;letter-spacing:-.055em;font-weight:700;margin:0 0 16px}
+.sub{font-size:clamp(18px,2.2vw,28px);color:var(--mut);letter-spacing:-.025em;margin:0}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:clamp(32px,5vw,64px) 0;padding:18px 0;border-top:1.5px solid var(--fg);font-size:16px;font-weight:500}
+.meta b{display:block;color:var(--mut);font-size:13px;font-weight:600;margin-bottom:4px}
+.big{aspect-ratio:16/9;border-radius:4px;overflow:hidden}.big svg,.g2 svg{width:100%;height:100%;display:block}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.5vw,20px);margin-top:clamp(12px,1.5vw,20px)}.g2>div{aspect-ratio:1;border-radius:4px;overflow:hidden}
+.txt{font-size:clamp(20px,2.4vw,34px);line-height:1.22;letter-spacing:-.03em;font-weight:500;max-width:30em;margin:clamp(36px,6vw,90px) 0}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1.5px solid var(--fg);padding-top:20px}
+.pn a{display:block}.pn small{display:block;color:var(--mut);font-size:14px;font-weight:600}.pn b{font-size:clamp(18px,2.4vw,32px);letter-spacing:-.03em;font-weight:600}.pn a:last-child{text-align:right}
+#tp{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:12;width:48px;height:48px;border-radius:99px;border:1.5px solid var(--fg);background:var(--bg);color:var(--fg);font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;transition:background .2s,color .2s}#tp:hover{background:var(--fg);color:var(--bg)}.big,.g2>div{cursor:zoom-in}#lb{display:none;position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.94);align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 64px) 72px calc(env(safe-area-inset-bottom,0px) + 64px)}body.lb #lb{display:flex}body.lb{overflow:hidden}#lbi{width:min(100%,1100px);aspect-ratio:4/3;max-height:100%;border-radius:4px;overflow:hidden;cursor:pointer}#lbi svg{width:100%;height:100%;display:block}.lbb{position:fixed;background:none;border:1.5px solid #fff;color:#fff;border-radius:99px;width:44px;height:44px;font-size:18px;cursor:pointer;z-index:31;padding:0}#lbx{top:calc(env(safe-area-inset-top,0px) + 14px);right:14px}#lbp,#lbn{top:50%;margin-top:-22px}#lbp{left:14px}#lbn{right:14px}#lbc{position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);left:0;right:0;text-align:center;color:#fff;font-size:14px;font-weight:600}@media(max-width:620px){#lb{padding-left:12px;padding-right:12px}#lbp,#lbn{top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 8px);margin:0}#lbp{left:16px}#lbn{right:16px}}@media(max-width:900px){.dn{display:none}#mb{display:block}.r{gap:12px}.sk{grid-template-columns:1fr 1fr}.meta{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){body{font-size:16px}.grid{grid-template-columns:1fr}.hero .row{flex-direction:column;align-items:flex-start}.g2{grid-template-columns:1fr}.cap{flex-direction:column;gap:2px}.cap .y{text-align:left}.sk{grid-template-columns:1fr}.pn{grid-template-columns:1fr}.pn a:last-child{text-align:left}.big{aspect-ratio:4/3}header .wrap{height:56px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top" data-i="name"></a>
+<div class="r"><nav class="dn" id="dn"></nav><div class="lg"><button data-l="uk">UA</button><button data-l="en">EN</button></div><button id="th" aria-label="Theme">◐</button><button id="mb" aria-label="Menu"></button></div></div></header>
+<nav id="ov"></nav><div id="bd"></div>
+<button id="tp" aria-label="Back to top">↑</button>
+<div id="lb"><button class="lbb" id="lbx" aria-label="Close">✕</button><button class="lbb" id="lbp" aria-label="Previous">←</button><div id="lbi"></div><button class="lbb" id="lbn" aria-label="Next">→</button><div id="lbc"></div></div>
+
+<main id="home"><div class="wrap">
+<div class="hero" id="top"><small data-i="role"></small><h1 data-i="h1"></h1>
+<div class="row"><p data-i="lead"></p><a class="cta" href="#works" data-i="cta"></a></div></div>
+
+<div class="sh" id="works"><b data-i="works"></b><span id="cnt"></span></div>
+<div class="grid" id="grid"></div>
+
+<div class="sh" id="about"><b data-i="about"></b><span>(01)</span></div>
+<section class="a"><p class="st" data-i="st"></p><p class="st" data-i="st2" style="font-size:clamp(20px,2.6vw,34px);color:var(--mut)"></p>
+<div class="sk" id="skills"></div></section>
+</div>
+<footer id="contact"><div class="wrap"><h2 class="hi" data-i="hi"></h2><a class="em" href="mailto:aevcineca@gmail.com">aevcineca@gmail.com</a>
+<div class="fr"><button class="cp" id="cp"></button><a href="https://www.instagram.com/andriy4965/" target="_blank" rel="noopener">Instagram</a><a href="https://www.behance.net/art_indy" target="_blank" rel="noopener">Behance</a><a href="https://t.me/art_indy" target="_blank" rel="noopener">Telegram</a></div>
+<div class="cr"><span>© 2026</span><a href="#top" data-i="up"></a></div></div></footer></main>
+
+<div id="detail"><div class="wrap" id="dv"></div></div>
+
+<script>
+var T={uk:{name:"Євчинець Андрій",role:"Графічний дизайнер",h1:"Роблю ідеї видимими.",lead:"Айдентика, плакати та цифрова графіка. Мінімум форм — максимум сенсу.",cta:"Дивитись роботи",works:"Роботи",about:"Про мене",skills:"Навички",
+st:"Графічний дизайнер із любов’ю до мінімалізму й типографіки.",st2:"Допомагаю брендам виглядати чітко й упізнавано — від логотипу до цілої візуальної системи. Працюю зі студіями, стартапами та культурними проєктами.",
+hi:"Привіт!",cp:"Копіювати",cpd:"Скопійовано",up:"Нагору ↑",menu:"Меню",close:"Закрити",back:"← Усі роботи",yr:"Рік",rl:"Роль",tl:"Інструменти",cat:"Категорія",pv:"← Попередня",nx:"Наступна →",
+sk:[["Брендинг",["Айдентика","Логотипи","Брендбуки"]],["Друк",["Постери","Обкладинки","Верстка"]],["Цифрове",["UI/UX","Інфографіка","Соцмережі"]],["Інструменти",["Illustrator","Photoshop","Figma","InDesign"]]]},
+en:{name:"Andrii Yevchynets",role:"Graphic designer",h1:"I make ideas visible.",lead:"Identity, posters and digital graphics. Minimum of form, maximum of meaning.",cta:"View work",works:"Work",about:"About",skills:"Skills",
+st:"A graphic designer in love with minimalism and typography.",st2:"I help brands look clear and recognisable, from a logo to a complete visual system. I work with studios, startups and cultural projects.",
+hi:"Say hello!",cp:"Copy",cpd:"Copied",up:"Back to top ↑",menu:"Menu",close:"Close",back:"← All work",yr:"Year",rl:"Role",tl:"Tools",cat:"Category",pv:"← Previous",nx:"Next →",
+sk:[["Branding",["Identity","Logos","Brand books"]],["Print",["Posters","Book covers","Layout"]],["Digital",["UI/UX","Infographics","Social media"]],["Tools",["Illustrator","Photoshop","Figma","InDesign"]]]}};
+var W=[
+{id:"work-1",c1:"#e2431f",c2:"#f6d9cf",y:"2026",
+uk:{t:"Айдентика кав’ярні",g:"Тепла простота форми",c:"Брендинг",r:"Айдентика, логотип",tl:"Illustrator, Figma",d:"Повна айдентика невеликої кав’ярні: логотип, кольорова палітра, меню та пакування. Основна ідея — тепла простота й упізнавана форма чашки."},
+en:{t:"Café identity",g:"Warm simplicity of form",c:"Branding",r:"Identity, logo",tl:"Illustrator, Figma",d:"A complete identity for a small café: logo, colour palette, menu and packaging. The core idea is a warm, simple and recognisable cup shape."}},
+{id:"work-2",c1:"#1d3bd1",c2:"#dfe4fb",y:"2025",
+uk:{t:"Серія постерів",g:"Ритм із геометрії",c:"Плакат",r:"Ілюстрація, типографіка",tl:"Photoshop, Illustrator",d:"Серія з трьох постерів для музичного фестивалю. Сміливі геометричні форми та обмежена палітра створюють ритм і впізнавану серію."},
+en:{t:"Poster series",g:"Rhythm from geometry",c:"Poster",r:"Illustration, typography",tl:"Photoshop, Illustrator",d:"A series of three posters for a music festival. Bold geometric shapes and a limited palette create rhythm and a recognisable set."}},
+{id:"work-3",c1:"#0f7b5f",c2:"#d6efe7",y:"2025",
+uk:{t:"Редизайн застосунку",g:"Простіше щодня",c:"UI/UX",r:"UI-дизайн, прототип",tl:"Figma",d:"Оновлення інтерфейсу застосунку для трекінгу звичок: спрощена навігація, нова типографіка та система компонентів."},
+en:{t:"App redesign",g:"Simpler every day",c:"UI/UX",r:"UI design, prototype",tl:"Figma",d:"A refreshed interface for a habit-tracking app: simplified navigation, new typography and a component system."}},
+{id:"work-4",c1:"#111110",c2:"#e7e3da",y:"2024",
+uk:{t:"Обкладинка книги",g:"Один символ, один шрифт",c:"Друк",r:"Обкладинка, верстка",tl:"InDesign, Illustrator",d:"Мінімалістична обкладинка для збірки есеїв. Один сильний символ і виразний шрифт замість складної ілюстрації."},
+en:{t:"Book cover",g:"One symbol, one typeface",c:"Print",r:"Cover, layout",tl:"InDesign, Illustrator",d:"A minimalist cover for a collection of essays. One strong symbol and an expressive typeface instead of a complex illustration."}},
+{id:"work-5",c1:"#c98a1d",c2:"#f5e8cc",y:"2024",
+uk:{t:"Логотип студії йоги",g:"Лінія дихання",c:"Брендинг",r:"Логотип, гайдлайн",tl:"Illustrator",d:"Логотип і короткий брендбук для студії йоги. Плавна лінія як символ дихання та руху."},
+en:{t:"Yoga studio logo",g:"A line of breath",c:"Branding",r:"Logo, guidelines",tl:"Illustrator",d:"A logo and a short brand book for a yoga studio. A flowing line as a symbol of breath and movement."}},
+{id:"work-6",c1:"#8a2be2",c2:"#eadcfa",y:"2023",
+uk:{t:"Інфографіка для медіа",g:"Дані без шуму",c:"Графіка",r:"Інфографіка",tl:"Illustrator, Figma",d:"Набір інфографік для онлайн-видання. Складні дані подано просто: чіткі форми, мінімум тексту, один акцентний колір."},
+en:{t:"Media infographics",g:"Data without noise",c:"Graphics",r:"Infographics",tl:"Illustrator, Figma",d:"A set of infographics for an online publication. Complex data made simple: clear shapes, minimal text and a single accent colour."}}];
+var L="uk";try{var s=localStorage.getItem("lang");L=s||((navigator.language||"").slice(0,2)==="uk"?"uk":"en")}catch(e){}
+function $(i){return document.getElementById(i)}
+function art(w,i,sw){var a=sw?w.c2:w.c1,b=sw?w.c1:w.c2,k=[
+'<circle cx="200" cy="150" r="70" fill="'+a+'"/><circle cx="250" cy="150" r="70" fill="'+a+'" opacity=".5"/>',
+'<rect x="110" y="60" width="90" height="180" fill="'+a+'"/><rect x="200" y="120" width="90" height="120" fill="'+a+'" opacity=".5"/>',
+'<rect x="140" y="50" width="120" height="200" rx="18" fill="'+a+'"/><rect x="156" y="70" width="88" height="14" rx="7" fill="'+b+'"/><rect x="156" y="96" width="60" height="14" rx="7" fill="'+b+'" opacity=".6"/>',
+'<rect x="140" y="40" width="120" height="220" fill="'+b+'"/><circle cx="200" cy="120" r="30" fill="'+a+'"/><rect x="160" y="190" width="80" height="8" fill="'+a+'"/>',
+'<path d="M120 200 Q200 40 280 200" fill="none" stroke="'+a+'" stroke-width="14" stroke-linecap="round"/>',
+'<rect x="110" y="170" width="40" height="70" fill="'+a+'"/><rect x="165" y="120" width="40" height="120" fill="'+a+'" opacity=".7"/><rect x="220" y="70" width="40" height="170" fill="'+a+'" opacity=".45"/>'];
+return '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="'+(i==3&&!sw?a:b)+'"/>'+k[i]+'</svg>'}
+function nav(){var l=[["works",T[L].works],["about",T[L].about],["skills",T[L].skills],["contact",T[L].hi.replace("!","")]];
+return l.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join("")}
+function n2(i){return (i<9?"0":"")+(i+1)}
+function render(){var t=T[L];document.documentElement.lang=L;
+document.querySelectorAll("[data-i]").forEach(function(e){e.textContent=t[e.dataset.i]});
+document.querySelectorAll(".lg button").forEach(function(b){b.className=b.dataset.l===L?"on":""});
+$("dn").innerHTML=nav();$("ov").innerHTML=nav();$("mb").textContent=document.body.classList.contains("m")?t.close:t.menu;$("cp").textContent=t.cp;
+$("cnt").textContent="("+n2(W.length-1)+")";
+$("grid").innerHTML=W.map(function(w,i){var x=w[L];return '<a class="card" href="#'+w.id+'"><div class="thumb">'+art(w,i)+'</div><div class="cap"><div><b>'+x.t+'</b><span>'+x.g+'</span></div><span class="y">'+w.y+', '+x.c+'</span></div></a>'}).join("");
+$("skills").innerHTML=t.sk.map(function(g){return '<div><h3>'+g[0]+'</h3><ul>'+g[1].map(function(s){return '<li>'+s+'</li>'}).join("")+'</ul></div>'}).join("");
+route(true)}
+function route(keep){var h=location.hash.slice(1),i=W.findIndex(function(w){return w.id===h});
+document.body.classList.remove("m");$("mb").textContent=T[L].menu;
+if(i<0){document.body.classList.remove("d");if(!keep&&h&&$(h))$(h).scrollIntoView();return}
+var w=W[i],x=w[L],t=T[L],p=W[(i+W.length-1)%W.length],n=W[(i+1)%W.length],pi=(i+W.length-1)%W.length,ni=(i+1)%W.length;
+G=[art(w,i),art(w,i,1),art(w,(i+2)%6)];$("dv").innerHTML='<a class="bk" href="#works">'+t.back+'</a><h1>'+x.t+'</h1><p class="sub">'+x.g+' · '+n2(i)+' / '+n2(W.length-1)+'</p>'+
+'<div class="meta"><div><b>'+t.cat+'</b>'+x.c+'</div><div><b>'+t.yr+'</b>'+w.y+'</div><div><b>'+t.rl+'</b>'+x.r+'</div><div><b>'+t.tl+'</b>'+x.tl+'</div></div>'+
+'<div class="big" data-g="0">'+G[0]+'</div><div class="g2"><div data-g="1">'+G[1]+'</div><div data-g="2">'+G[2]+'</div></div>'+
+'<p class="txt">'+x.d+'</p><div class="pn"><a href="#'+p.id+'"><small>'+t.pv+'</small><b>'+p[L].t+'</b></a><a href="#'+n.id+'"><small>'+t.nx+'</small><b>'+n[L].t+'</b></a></div>';
+document.body.classList.add("d");if(!keep)window.scrollTo(0,0)}
+window.addEventListener("hashchange",function(){document.body.classList.remove("lb");route(false)});
+document.querySelectorAll(".lg button").forEach(function(b){b.onclick=function(){L=b.dataset.l;try{localStorage.setItem("lang",L)}catch(e){}render()}});
+$("mb").onclick=function(){document.body.classList.toggle("m");$("mb").textContent=document.body.classList.contains("m")?T[L].close:T[L].menu};
+function cm(){document.body.classList.remove("m");$("mb").textContent=T[L].menu}$("ov").onclick=cm;$("bd").onclick=cm;$("tp").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+try{var st=localStorage.getItem("theme");if(st)document.documentElement.dataset.theme=st}catch(e){}
+$("th").onclick=function(){var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches,n=d?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}};
+var G=[],gi=0;function cl(){document.body.classList.remove("lb")}
+function lb(n){gi=(n+G.length)%G.length;$("lbi").innerHTML=G[gi];$("lbc").textContent=(gi+1)+" / "+G.length;document.body.classList.add("lb")}
+$("dv").onclick=function(e){var el=e.target.closest("[data-g]");if(el)lb(+el.dataset.g)};
+$("lbx").onclick=cl;$("lbp").onclick=function(){lb(gi-1)};$("lbn").onclick=function(){lb(gi+1)};$("lbi").onclick=function(){lb(gi+1)};
+$("lb").onclick=function(e){if(e.target===$("lb"))cl()};
+document.addEventListener("keydown",function(e){if(!document.body.classList.contains("lb"))return;if(e.key==="Escape")cl();if(e.key==="ArrowRight")lb(gi+1);if(e.key==="ArrowLeft")lb(gi-1)});
+var tx=0;$("lb").addEventListener("touchstart",function(e){tx=e.touches[0].clientX},{passive:true});$("lb").addEventListener("touchend",function(e){var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)lb(gi+(d<0?1:-1))});
+$("cp").onclick=function(){var b=$("cp");function ok(){b.textContent=T[L].cpd;setTimeout(function(){b.textContent=T[L].cp},1500)}
+try{navigator.clipboard.writeText("aevcineca@gmail.com").then(ok,ok)}catch(e){ok()}};
+render();
+</script>
+</body>
+</html>
+cover">
 <title>Портфоліо графічного дизайнера</title>
 <meta name="claude:search" content="Мінімалістичне двомовне (українська та англійська) портфоліо графічного дизайнера у стилі сучасних креативних студій на кшталт Koto. Великі заголовки, сітка проєктів, сторінка кожної роботи, про мене, навички та контакти. Адаптовано під телефони, є світла й темна теми.">
 <style>
